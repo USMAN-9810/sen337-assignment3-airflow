@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+airflow.db
+airflow.cfg
+logs/
+output/
+.env
+*.env
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+airflow_home/
